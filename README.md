@@ -1,2 +1,2 @@
 # Digit-Vault
-This is application for student expense and account management =
+Web application for student expense and account management
